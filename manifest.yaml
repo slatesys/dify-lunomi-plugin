@@ -1,0 +1,38 @@
+version: 0.0.1
+type: plugin
+author: slatesys
+name: lunomi
+label:
+  en_US: Lunomi
+  zh_Hans: Lunomi
+description:
+  en_US: 1M-context uncensored open-weight FP8 models (DeepSeek V4.1 Flash, Qwen4 35B-A3B) with automatic prefix caching and zero data retention from Lunomi.
+  zh_Hans: 来自 Lunomi 的 1M 上下文无审查开源权重 FP8 模型（DeepSeek V4.1 Flash、Qwen4 35B-A3B），支持自动前缀缓存与零数据留存。
+tags:
+  - agent
+icon: lunomi.svg
+icon_dark: lunomi-dark.svg
+resource:
+  memory: 268435456
+  permission: {}
+plugins:
+  models:
+    - provider/lunomi.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+  minimum_dify_version: null
+created_at: 2026-12-08T12:00:00Z
+privacy: PRIVACY.md
+repo: https://github.com/slatesys/dify-lunomi-plugin
+contact: support@lunomi.io
+network:
+  domains:
+    - api.lunomi.io
+verified: false

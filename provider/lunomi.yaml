@@ -1,0 +1,86 @@
+provider: lunomi
+label:
+  en_US: "Lunomi"
+  zh_Hans: "Lunomi"
+description:
+  en_US: "1M-context uncensored open-weight FP8 models with automatic prefix caching and zero data retention."
+  zh_Hans: "支持自动前缀缓存与零数据留存的 1M 上下文无审查开源权重 FP8 模型。"
+icon_small:
+  en_US: "lunomi.svg"
+icon_large:
+  en_US: "lunomi-dark.svg"
+background: "#171717"
+help:
+  title:
+    en_US: "Get your API Key from Lunomi"
+    zh_Hans: "获取 Lunomi API Key"
+  url:
+    en_US: "https://lunomi.io/keys"
+supported_model_types:
+  - llm
+configurate_methods:
+  - predefined-model
+  - customizable-model
+
+provider_credential_schema:
+  credential_form_schemas:
+    - variable: api_key
+      label:
+        en_US: API Key
+        zh_Hans: API 密钥
+      type: secret-input
+      required: true
+      placeholder:
+        en_US: Enter your Lunomi API key
+        zh_Hans: 输入你的 Lunomi API 密钥
+    - variable: endpoint_url
+      label:
+        en_US: API Base URL
+        zh_Hans: API Base URL
+      type: text-input
+      required: false
+      placeholder:
+        en_US: "https://api.lunomi.io/v1"
+      help:
+        en_US: "Optional. Defaults to https://api.lunomi.io/v1."
+        zh_Hans: "可选，默认为 https://api.lunomi.io/v1。"
+
+model_credential_schema:
+  model:
+    label:
+      en_US: Model Name
+      zh_Hans: 模型名称
+    placeholder:
+      en_US: "e.g. deepseek-v4.1-flash-uncensored"
+  credential_form_schemas:
+    - variable: api_key
+      label:
+        en_US: API Key
+        zh_Hans: API 密钥
+      type: secret-input
+      required: true
+      placeholder:
+        en_US: Enter your Lunomi API key
+        zh_Hans: 输入你的 Lunomi API 密钥
+    - variable: endpoint_url
+      label:
+        en_US: API Base URL
+        zh_Hans: API Base URL
+      type: text-input
+      required: false
+      placeholder:
+        en_US: "https://api.lunomi.io/v1"
+      help:
+        en_US: "Optional. Defaults to https://api.lunomi.io/v1."
+        zh_Hans: "可选，默认为 https://api.lunomi.io/v1。"
+
+models:
+  llm:
+    predefined:
+      - "models/llm/*.yaml"
+    position: "models/llm/_position.yaml"
+extra:
+  python:
+    provider_source: provider/lunomi.py
+    model_sources:
+      - models/llm/llm.py
