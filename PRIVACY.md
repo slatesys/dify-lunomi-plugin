@@ -10,4 +10,4 @@ This plugin connects your Dify workspace to the [Lunomi API](https://api.lunomi.
 ## Data Retention & Logging
 
 - **Plugin:** This plugin stores no user data locally, collects no telemetry, and makes no network requests to any third-party endpoint outside your configured Lunomi base URL.
-- **Lunomi API:** Lunomi operates with **zero data retention (ZDR)** — prompts and completions are processed in memory and are not logged or used for model training. Full policy: <https://lunomi.io/privacy>.
+- **Lunomi API:** Lunomi does not log prompts or responses or use them for training. Usage, account and billing records are retained separately. See <https://lunomi.io/privacy>.

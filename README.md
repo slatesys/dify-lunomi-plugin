@@ -1,11 +1,11 @@
 # Lunomi Model Provider Plugin for Dify
 
-Official-style Dify model provider plugin for [Lunomi](https://lunomi.io), serving 1M-context uncensored open-weight FP8 models with structured tool calling, automatic prefix caching, and zero data retention.
+Dify model provider plugin for [Lunomi](https://lunomi.io), serving 1M-context uncensored open-weight models with structured tool calling, automatic prefix caching, and no prompt or reply logging.
 
 - **Source repository:** <https://github.com/slatesys/dify-lunomi-plugin>
 - **API documentation:** <https://lunomi.io/docs>
 - **Pricing:** <https://lunomi.io/pricing>
-- **Privacy (ZDR):** <https://lunomi.io/privacy>
+- **Privacy:** <https://lunomi.io/privacy>
 
 ## Predefined Models
 
@@ -13,8 +13,12 @@ Official-style Dify model provider plugin for [Lunomi](https://lunomi.io), servi
 | --- | ---: | ---: | --- | :---: |
 | `deepseek-v4.1-flash-uncensored` | 1,048,576 | 32,768 | $0.18 / $0.75 ($0.035 cached) | Yes |
 | `deepseek-v4.1-flash-uncensored-nothink` | 1,048,576 | 32,768 | $0.18 / $0.75 ($0.035 cached) | Yes |
-| `qwen4-35b-a3b-uncensored` | 1,048,576 | 32,768 | $0.08 / $0.30 ($0.012 cached) | Yes |
-| `qwen4-35b-a3b-uncensored-nothink` | 1,048,576 | 32,768 | $0.08 / $0.30 ($0.012 cached) | Yes |
+| `qwen4-35b-a3b-uncensored` | 1,048,576 | 32,768 | $0.09 / $0.40 ($0.019 cached) | Yes |
+| `qwen4-35b-a3b-uncensored-nothink` | 1,048,576 | 32,768 | $0.09 / $0.40 ($0.019 cached) | Yes |
+
+## Context and billing
+
+Eligible GitHub signups can try the API with $0.15. A first top-up of $5 or more unlocks full 1M context. Prices are per million tokens. See [current rates](https://lunomi.io/pricing) and [limits](https://lunomi.io/docs).
 
 ## Setup
 

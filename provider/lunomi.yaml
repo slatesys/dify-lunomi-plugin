@@ -3,8 +3,8 @@ label:
   en_US: "Lunomi"
   zh_Hans: "Lunomi"
 description:
-  en_US: "1M-context uncensored open-weight FP8 models with automatic prefix caching and zero data retention."
-  zh_Hans: "支持自动前缀缓存与零数据留存的 1M 上下文无审查开源权重 FP8 模型。"
+  en_US: "1M-context uncensored open-weight models with automatic prefix caching and no prompt or reply logging."
+  zh_Hans: "支持自动前缀缓存与不记录提示词和回复内容的 1M 上下文无审查开源权重模型。"
 icon_small:
   en_US: "lunomi.svg"
 icon_large:

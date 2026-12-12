@@ -1,4 +1,4 @@
-version: 0.0.1
+version: 0.0.2
 type: plugin
 author: slatesys
 name: lunomi
@@ -6,8 +6,8 @@ label:
   en_US: Lunomi
   zh_Hans: Lunomi
 description:
-  en_US: 1M-context uncensored open-weight FP8 models (DeepSeek V4.1 Flash, Qwen4 35B-A3B) with automatic prefix caching and zero data retention from Lunomi.
-  zh_Hans: 来自 Lunomi 的 1M 上下文无审查开源权重 FP8 模型（DeepSeek V4.1 Flash、Qwen4 35B-A3B），支持自动前缀缓存与零数据留存。
+  en_US: 1M-context uncensored open-weight models (DeepSeek V4.1 Flash, Qwen4 35B-A3B) with automatic prefix caching and no prompt or reply logging by Lunomi.
+  zh_Hans: 来自 Lunomi 的 1M 上下文无审查开源权重模型（DeepSeek V4.1 Flash、Qwen4 35B-A3B），支持自动前缀缓存与不记录提示词和回复内容。
 tags:
   - agent
 icon: lunomi.svg
